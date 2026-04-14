@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            text-align: center;
+            align-items: center;
+
+        }
+        button{
+            padding: 10px 20px;
+
+            margin-top: 20px;
+            border-radius: 5px;
+            font-size: 20px;
+            font-weight: 700;
+            background-color: wheat ;
+        }
+        button:hover{ 
+            background-color: rgb(221, 172, 81);
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="tablemaker()">Run</button>
+    <script>
+        function tablemaker(){
+        let num = prompt("Enter a number to see  its table.");
+
+        if (num === null || num === "") {
+            alert("Please enter a number");
+          return;
+           
+        }
+        let result =""
+    
+        for(let i=1; i<= 10 ; i++){
+             result += num + " X " + i +" = "  +( num * i) + "\n"
+
+
+        }
+        alert(result)
+
+    }
+    </script>
+</body>
+</html>
